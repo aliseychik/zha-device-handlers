@@ -1,0 +1,877 @@
+{
+  "home_assistant": {
+    "arch": "x86_64",
+    "dev": false,
+    "docker": true,
+    "hassio": true,
+    "installation_type": "Home Assistant OS",
+    "os_name": "Linux",
+    "os_version": "6.18.58-haos",
+    "python_version": "3.14.10",
+    "timezone": "Europe/Amsterdam",
+    "version": "2026.12.3",
+    "virtualenv": false,
+    "container_arch": "amd64",
+    "supervisor": "2026.12.4",
+    "host_os": "Home Assistant OS 18.4",
+    "docker_version": "29.8.2",
+    "chassis": "vm",
+    "run_as_root": true
+  },
+  "integration_manifest": {
+    "domain": "zha",
+    "name": "Zigbee Home Automation",
+    "after_dependencies": [
+      "hassio",
+      "onboarding"
+    ],
+    "categories": [
+      "hubs_protocols.wireless_protocols"
+    ],
+    "codeowners": [
+      "dmulcahey",
+      "adminiuga",
+      "puddly",
+      "TheJulianJES"
+    ],
+    "config_flow": true,
+    "connectivity": [
+      "zigbee"
+    ],
+    "dependencies": [
+      "file_upload",
+      "homeassistant_hardware",
+      "usb"
+    ],
+    "documentation": "https://www.home-assistant.io/integrations/zha",
+    "integration_type": "hub",
+    "iot_class": "local_polling",
+    "loggers": [
+      "aiosqlite",
+      "bellows",
+      "crccheck",
+      "pure_pcapy3",
+      "zhaquirks",
+      "zigpy",
+      "zigpy_deconz",
+      "zigpy_xbee",
+      "zigpy_zigate",
+      "zigpy_znp",
+      "zha",
+      "universal_silabs_flasher",
+      "serialx"
+    ],
+    "requirements": [
+      "zha==2.5.2",
+      "zha-quirks==2.5.1"
+    ],
+    "usb": [
+      {
+        "description": "*2652*",
+        "known_devices": [
+          "slae.sh cc2652rb stick"
+        ],
+        "pid": "EA60",
+        "vid": "10C4"
+      },
+      {
+        "description": "*slzb-07*",
+        "known_devices": [
+          "smlight slzb-07"
+        ],
+        "pid": "EA60",
+        "vid": "10C4"
+      },
+      {
+        "description": "*sonoff*plus*",
+        "known_devices": [
+          "sonoff zigbee dongle plus v2"
+        ],
+        "pid": "55D4",
+        "vid": "1A86"
+      },
+      {
+        "description": "*sonoff*plus*",
+        "known_devices": [
+          "sonoff zigbee dongle plus"
+        ],
+        "pid": "EA60",
+        "vid": "10C4"
+      },
+      {
+        "description": "*tubeszb*",
+        "known_devices": [
+          "TubesZB Coordinator"
+        ],
+        "pid": "EA60",
+        "vid": "10C4"
+      },
+      {
+        "description": "*tubeszb*",
+        "known_devices": [
+          "TubesZB Coordinator"
+        ],
+        "pid": "7523",
+        "vid": "1A86"
+      },
+      {
+        "description": "*zigstar*",
+        "known_devices": [
+          "ZigStar Coordinators"
+        ],
+        "pid": "7523",
+        "vid": "1A86"
+      },
+      {
+        "description": "*conbee*",
+        "known_devices": [
+          "Conbee II"
+        ],
+        "pid": "0030",
+        "vid": "1CF1"
+      },
+      {
+        "description": "*conbee*",
+        "known_devices": [
+          "Conbee III"
+        ],
+        "pid": "6015",
+        "vid": "0403"
+      },
+      {
+        "description": "*zigbee*",
+        "known_devices": [
+          "Nortek HUSBZB-1"
+        ],
+        "pid": "8A2A",
+        "vid": "10C4"
+      },
+      {
+        "description": "*zigate*",
+        "known_devices": [
+          "ZiGate+"
+        ],
+        "pid": "6015",
+        "vid": "0403"
+      },
+      {
+        "description": "*zigate*",
+        "known_devices": [
+          "ZiGate"
+        ],
+        "pid": "EA60",
+        "vid": "10C4"
+      },
+      {
+        "description": "*bv 2010/10*",
+        "known_devices": [
+          "Bitron Video AV2010/10"
+        ],
+        "pid": "8B34",
+        "vid": "10C4"
+      },
+      {
+        "description": "*sonoff*max*",
+        "known_devices": [
+          "SONOFF Dongle Max MG24"
+        ],
+        "pid": "EA60",
+        "vid": "10C4"
+      },
+      {
+        "description": "*sonoff*lite*mg21*",
+        "known_devices": [
+          "sonoff zigbee dongle lite mg21"
+        ],
+        "pid": "EA60",
+        "vid": "10C4"
+      },
+      {
+        "description": "*sonoff*max*cc2674p10*",
+        "known_devices": [
+          "SONOFF Dongle Max CC2674P10"
+        ],
+        "pid": "4001",
+        "vid": "303A"
+      }
+    ],
+    "zeroconf": [
+      {
+        "name": "tube*",
+        "type": "_esphomelib._tcp.local."
+      },
+      {
+        "name": "*zigate*",
+        "type": "_zigate-zigbee-gateway._tcp.local."
+      },
+      {
+        "name": "*zigstar*",
+        "type": "_zigstar_gw._tcp.local."
+      },
+      {
+        "name": "uzg-01*",
+        "type": "_uzg-01._tcp.local."
+      },
+      {
+        "name": "slzb-06*",
+        "type": "_slzb-06._tcp.local."
+      },
+      {
+        "name": "xzg*",
+        "type": "_xzg._tcp.local."
+      },
+      {
+        "name": "czc*",
+        "type": "_czc._tcp.local."
+      },
+      {
+        "name": "*",
+        "type": "_zigbee-coordinator._tcp.local."
+      }
+    ],
+    "is_built_in": true,
+    "overwrites_built_in": false
+  },
+  "data": {
+    "version": 3,
+    "ieee": "**REDACTED**",
+    "nwk": "0x4326",
+    "manufacturer": "LUMI",
+    "model": "lumi.switch.l1aeu1",
+    "friendly_manufacturer": "Aqara",
+    "friendly_model": "Wall Switch H1 EU",
+    "name": "Aqara Wall Switch H1 EU",
+    "quirk_applied": true,
+    "quirk_class": "aqara_switch_h1_eu:(LUMI / lumi.switch.l1aeu1)",
+    "exposes_features": [],
+    "manufacturer_code": 4447,
+    "power_source": "Battery or Unknown",
+    "lqi": 156,
+    "rssi": -61,
+    "last_seen": "2026-12-22T13:03:48.378761+00:00",
+    "available": true,
+    "device_type": "EndDevice",
+    "active_coordinator": false,
+    "node_descriptor": {
+      "logical_type": "EndDevice",
+      "complex_descriptor_available": false,
+      "user_descriptor_available": false,
+      "reserved": 0,
+      "aps_flags": 0,
+      "frequency_band": 8,
+      "mac_capability_flags": 128,
+      "manufacturer_code": 4447,
+      "maximum_buffer_size": 127,
+      "maximum_incoming_transfer_size": 100,
+      "server_mask": 11264,
+      "maximum_outgoing_transfer_size": 100,
+      "descriptor_capability_field": 0
+    },
+    "endpoints": {
+      "1": {
+        "profile_id": 260,
+        "device_type": {
+          "name": "ON_OFF_SWITCH",
+          "id": 0
+        },
+        "in_clusters": [
+          {
+            "cluster_id": "0x0000",
+            "endpoint_attribute": "basic",
+            "attributes": [
+              {
+                "id": "0x0004",
+                "name": "manufacturer",
+                "zcl_type": "string",
+                "value": "LUMI"
+              },
+              {
+                "id": "0x0005",
+                "name": "model",
+                "zcl_type": "string",
+                "value": "lumi.switch.l1aeu1"
+              }
+            ]
+          },
+          {
+            "cluster_id": "0x0002",
+            "endpoint_attribute": "device_temperature",
+            "attributes": [
+              {
+                "id": "0x0000",
+                "name": "current_temperature",
+                "zcl_type": "int16",
+                "value": 2300
+              }
+            ]
+          },
+          {
+            "cluster_id": "0x0003",
+            "endpoint_attribute": "identify",
+            "attributes": []
+          },
+          {
+            "cluster_id": "0x0004",
+            "endpoint_attribute": "groups",
+            "attributes": []
+          },
+          {
+            "cluster_id": "0x0005",
+            "endpoint_attribute": "scenes",
+            "attributes": []
+          },
+          {
+            "cluster_id": "0x0006",
+            "endpoint_attribute": "on_off",
+            "attributes": [
+              {
+                "id": "0x0000",
+                "name": "on_off",
+                "zcl_type": "bool",
+                "value": 0
+              },
+              {
+                "id": "0x4003",
+                "name": "start_up_on_off",
+                "zcl_type": "enum8",
+                "unsupported": true
+              }
+            ]
+          },
+          {
+            "cluster_id": "0x0009",
+            "endpoint_attribute": "alarms",
+            "attributes": []
+          },
+          {
+            "cluster_id": "0x0012",
+            "endpoint_attribute": "multistate_input",
+            "attributes": []
+          },
+          {
+            "cluster_id": "0xfcc0",
+            "endpoint_attribute": "opple_cluster",
+            "attributes": [
+              {
+                "id": "0x0203",
+                "name": "do_not_disturb",
+                "zcl_type": "bool",
+                "value": 0
+              },
+              {
+                "id": "0x0004",
+                "name": "mode_switch",
+                "zcl_type": "uint16",
+                "value": 4
+              },
+              {
+                "id": "0x0200",
+                "name": "operation_mode",
+                "zcl_type": "uint8",
+                "value": 1
+              },
+              {
+                "id": "0x0002",
+                "name": "power_outage_count",
+                "zcl_type": "uint8",
+                "value": 7
+              },
+              {
+                "id": "0x0201",
+                "name": "power_outage_memory",
+                "zcl_type": "bool",
+                "value": 0
+              },
+              {
+                "id": "0x00f0",
+                "name": "reverse_indicator_light",
+                "zcl_type": "uint8",
+                "value": 0
+              },
+              {
+                "id": "0x0125",
+                "name": "switch_mode",
+                "zcl_type": "uint8",
+                "unsupported": true
+              }
+            ]
+          },
+          {
+            "cluster_id": "0xfcf7",
+            "endpoint_attribute": "aqara_h1_diagnostics",
+            "attributes": [
+              {
+                "id": "0x0000",
+                "name": "power_outage_count",
+                "zcl_type": "uint16",
+                "value": 6
+              }
+            ]
+          }
+        ],
+        "out_clusters": [
+          {
+            "cluster_id": "0x000a",
+            "endpoint_attribute": "time",
+            "attributes": []
+          },
+          {
+            "cluster_id": "0x0019",
+            "endpoint_attribute": "ota",
+            "attributes": [
+              {
+                "id": "0x0002",
+                "name": "current_file_version",
+                "zcl_type": "uint32",
+                "value": 3595
+              }
+            ],
+            "last_query_cmd": {
+              "manufacturer_code": 4447,
+              "image_type": 2968,
+              "current_file_version": 3595,
+              "hardware_version": null
+            }
+          }
+        ]
+      },
+      "41": {
+        "profile_id": 260,
+        "device_type": {
+          "name": "ON_OFF_SWITCH",
+          "id": 0
+        },
+        "in_clusters": [
+          {
+            "cluster_id": "0x0012",
+            "endpoint_attribute": "multistate_input",
+            "attributes": [
+              {
+                "id": "0x0055",
+                "name": "present_value",
+                "zcl_type": "uint16",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "out_clusters": []
+      },
+      "242": {
+        "profile_id": 41440,
+        "device_type": {
+          "name": "PROXY_BASIC",
+          "id": 97
+        },
+        "in_clusters": [],
+        "out_clusters": [
+          {
+            "cluster_id": "0x0021",
+            "endpoint_attribute": "green_power",
+            "attributes": []
+          }
+        ]
+      }
+    },
+    "original_signature": {
+      "manufacturer": "LUMI",
+      "model": "lumi.switch.l1aeu1",
+      "node_desc": {
+        "logical_type": 2,
+        "complex_descriptor_available": 0,
+        "user_descriptor_available": 0,
+        "reserved": 0,
+        "aps_flags": 0,
+        "frequency_band": 8,
+        "mac_capability_flags": 128,
+        "manufacturer_code": 4447,
+        "maximum_buffer_size": 127,
+        "maximum_incoming_transfer_size": 100,
+        "server_mask": 11264,
+        "maximum_outgoing_transfer_size": 100,
+        "descriptor_capability_field": 0
+      },
+      "endpoints": {
+        "1": {
+          "profile_id": "0x0104",
+          "device_type": "0x0100",
+          "input_clusters": [
+            "0x0000",
+            "0x0002",
+            "0x0003",
+            "0x0004",
+            "0x0005",
+            "0x0006",
+            "0x0009"
+          ],
+          "output_clusters": [
+            "0x000a",
+            "0x0019"
+          ]
+        },
+        "242": {
+          "profile_id": "0xa1e0",
+          "device_type": "0x0061",
+          "input_clusters": [],
+          "output_clusters": [
+            "0x0021"
+          ]
+        }
+      }
+    },
+    "zha_lib_entities": {
+      "button": [
+        {
+          "fallback_name": null,
+          "unique_id": "**REDACTED**",
+          "migrate_unique_ids": [],
+          "platform": "button",
+          "class_name": "IdentifyButton",
+          "translation_key": null,
+          "translation_placeholders": null,
+          "device_class": "identify",
+          "state_class": null,
+          "entity_category": "diagnostic",
+          "entity_registry_enabled_default": true,
+          "enabled": true,
+          "primary": false,
+          "extra_state_attribute_names": [],
+          "device_ieee": "**REDACTED**",
+          "endpoint_id": 1,
+          "available": true,
+          "child_device_id": null,
+          "group_id": null,
+          "command": "identify",
+          "args": [
+            5
+          ],
+          "kwargs": {}
+        }
+      ],
+      "event": [
+        {
+          "fallback_name": "Button",
+          "unique_id": "**REDACTED**",
+          "migrate_unique_ids": [],
+          "platform": "event",
+          "class_name": "ZhaEventButton",
+          "translation_key": "button",
+          "translation_placeholders": null,
+          "device_class": "button",
+          "state_class": null,
+          "entity_category": null,
+          "entity_registry_enabled_default": true,
+          "enabled": true,
+          "primary": false,
+          "extra_state_attribute_names": [],
+          "device_ieee": "**REDACTED**",
+          "endpoint_id": 41,
+          "available": true,
+          "child_device_id": null,
+          "group_id": null,
+          "event_types": [
+            "single_press",
+            "multi_press"
+          ]
+        }
+      ],
+      "select": [
+        {
+          "fallback_name": "Mode switch",
+          "unique_id": "**REDACTED**",
+          "migrate_unique_ids": [],
+          "platform": "select",
+          "class_name": "ZCLEnumSelectEntity",
+          "translation_key": "mode_switch",
+          "translation_placeholders": null,
+          "device_class": null,
+          "state_class": null,
+          "entity_category": "config",
+          "entity_registry_enabled_default": true,
+          "enabled": true,
+          "primary": false,
+          "extra_state_attribute_names": [],
+          "device_ieee": "**REDACTED**",
+          "endpoint_id": 1,
+          "available": true,
+          "child_device_id": null,
+          "group_id": null,
+          "current_option": "AntiFlicker",
+          "enum": "AqaraH1ModeSwitch",
+          "options": [
+            "Quick",
+            "AntiFlicker"
+          ]
+        },
+        {
+          "fallback_name": "Operation mode",
+          "unique_id": "**REDACTED**",
+          "migrate_unique_ids": [],
+          "platform": "select",
+          "class_name": "ZCLEnumSelectEntity",
+          "translation_key": "operation_mode",
+          "translation_placeholders": null,
+          "device_class": null,
+          "state_class": null,
+          "entity_category": "config",
+          "entity_registry_enabled_default": true,
+          "enabled": true,
+          "primary": false,
+          "extra_state_attribute_names": [],
+          "device_ieee": "**REDACTED**",
+          "endpoint_id": 1,
+          "available": true,
+          "child_device_id": null,
+          "group_id": null,
+          "current_option": "Relay",
+          "enum": "AqaraH1OperationMode",
+          "options": [
+            "Decoupled",
+            "Relay"
+          ]
+        }
+      ],
+      "sensor": [
+        {
+          "fallback_name": null,
+          "unique_id": "**REDACTED**",
+          "migrate_unique_ids": [],
+          "platform": "sensor",
+          "class_name": "LQISensor",
+          "translation_key": "lqi",
+          "translation_placeholders": null,
+          "device_class": null,
+          "state_class": "measurement",
+          "entity_category": "diagnostic",
+          "entity_registry_enabled_default": false,
+          "enabled": false,
+          "primary": false,
+          "extra_state_attribute_names": [],
+          "device_ieee": "**REDACTED**",
+          "endpoint_id": null,
+          "available": true,
+          "child_device_id": null,
+          "group_id": null,
+          "native_value": 156,
+          "suggested_display_precision": null,
+          "unit": null
+        },
+        {
+          "fallback_name": null,
+          "unique_id": "**REDACTED**",
+          "migrate_unique_ids": [],
+          "platform": "sensor",
+          "class_name": "RSSISensor",
+          "translation_key": "rssi",
+          "translation_placeholders": null,
+          "device_class": "signal_strength",
+          "state_class": "measurement",
+          "entity_category": "diagnostic",
+          "entity_registry_enabled_default": false,
+          "enabled": false,
+          "primary": false,
+          "extra_state_attribute_names": [],
+          "device_ieee": "**REDACTED**",
+          "endpoint_id": null,
+          "available": true,
+          "child_device_id": null,
+          "group_id": null,
+          "native_value": -61,
+          "suggested_display_precision": null,
+          "unit": "dBm"
+        },
+        {
+          "fallback_name": null,
+          "unique_id": "**REDACTED**",
+          "migrate_unique_ids": [],
+          "platform": "sensor",
+          "class_name": "DeviceTemperature",
+          "translation_key": "device_temperature",
+          "translation_placeholders": null,
+          "device_class": "temperature",
+          "state_class": "measurement",
+          "entity_category": "diagnostic",
+          "entity_registry_enabled_default": true,
+          "enabled": true,
+          "primary": false,
+          "extra_state_attribute_names": [],
+          "device_ieee": "**REDACTED**",
+          "endpoint_id": 1,
+          "available": true,
+          "child_device_id": null,
+          "group_id": null,
+          "native_value": 23.0,
+          "suggested_display_precision": null,
+          "unit": "\u00b0C"
+        },
+        {
+          "fallback_name": "Power outage count",
+          "unique_id": "**REDACTED**",
+          "migrate_unique_ids": [],
+          "platform": "sensor",
+          "class_name": "Sensor",
+          "translation_key": "power_outage_count",
+          "translation_placeholders": null,
+          "device_class": null,
+          "state_class": "total_increasing",
+          "entity_category": "diagnostic",
+          "entity_registry_enabled_default": true,
+          "enabled": true,
+          "primary": false,
+          "extra_state_attribute_names": [],
+          "device_ieee": "**REDACTED**",
+          "endpoint_id": 1,
+          "available": true,
+          "child_device_id": null,
+          "group_id": null,
+          "native_value": 6,
+          "suggested_display_precision": null,
+          "unit": null
+        }
+      ],
+      "switch": [
+        {
+          "fallback_name": null,
+          "unique_id": "**REDACTED**",
+          "migrate_unique_ids": [],
+          "platform": "switch",
+          "class_name": "Switch",
+          "translation_key": "switch",
+          "translation_placeholders": null,
+          "device_class": null,
+          "state_class": null,
+          "entity_category": null,
+          "entity_registry_enabled_default": true,
+          "enabled": true,
+          "primary": true,
+          "extra_state_attribute_names": [],
+          "device_ieee": "**REDACTED**",
+          "endpoint_id": 1,
+          "available": true,
+          "child_device_id": null,
+          "group_id": null,
+          "is_on": 0
+        },
+        {
+          "fallback_name": "Disable LED at night",
+          "unique_id": "**REDACTED**",
+          "migrate_unique_ids": [],
+          "platform": "switch",
+          "class_name": "ConfigurableAttributeSwitch",
+          "translation_key": "led_disabled_night",
+          "translation_placeholders": null,
+          "device_class": null,
+          "state_class": null,
+          "entity_category": "config",
+          "entity_registry_enabled_default": true,
+          "enabled": true,
+          "primary": false,
+          "extra_state_attribute_names": [],
+          "device_ieee": "**REDACTED**",
+          "endpoint_id": 1,
+          "available": true,
+          "child_device_id": null,
+          "group_id": null,
+          "is_on": false,
+          "inverted": false,
+          "attribute_name": "do_not_disturb",
+          "invert_attribute_name": null,
+          "force_inverted": false,
+          "off_value": 0,
+          "on_value": 1
+        },
+        {
+          "fallback_name": "Power outage memory",
+          "unique_id": "**REDACTED**",
+          "migrate_unique_ids": [],
+          "platform": "switch",
+          "class_name": "ConfigurableAttributeSwitch",
+          "translation_key": "power_outage_memory",
+          "translation_placeholders": null,
+          "device_class": null,
+          "state_class": null,
+          "entity_category": "config",
+          "entity_registry_enabled_default": true,
+          "enabled": true,
+          "primary": false,
+          "extra_state_attribute_names": [],
+          "device_ieee": "**REDACTED**",
+          "endpoint_id": 1,
+          "available": true,
+          "child_device_id": null,
+          "group_id": null,
+          "is_on": false,
+          "inverted": false,
+          "attribute_name": "power_outage_memory",
+          "invert_attribute_name": null,
+          "force_inverted": false,
+          "off_value": 0,
+          "on_value": 1
+        },
+        {
+          "fallback_name": "Flip indicator light",
+          "unique_id": "**REDACTED**",
+          "migrate_unique_ids": [],
+          "platform": "switch",
+          "class_name": "ConfigurableAttributeSwitch",
+          "translation_key": "flip_indicator_light",
+          "translation_placeholders": null,
+          "device_class": null,
+          "state_class": null,
+          "entity_category": "config",
+          "entity_registry_enabled_default": true,
+          "enabled": true,
+          "primary": false,
+          "extra_state_attribute_names": [],
+          "device_ieee": "**REDACTED**",
+          "endpoint_id": 1,
+          "available": true,
+          "child_device_id": null,
+          "group_id": null,
+          "is_on": false,
+          "inverted": false,
+          "attribute_name": "reverse_indicator_light",
+          "invert_attribute_name": null,
+          "force_inverted": false,
+          "off_value": 0,
+          "on_value": 1
+        }
+      ],
+      "update": [
+        {
+          "fallback_name": null,
+          "unique_id": "**REDACTED**",
+          "migrate_unique_ids": [],
+          "platform": "update",
+          "class_name": "FirmwareUpdateEntity",
+          "translation_key": null,
+          "translation_placeholders": null,
+          "device_class": "firmware",
+          "state_class": null,
+          "entity_category": "config",
+          "entity_registry_enabled_default": true,
+          "enabled": true,
+          "primary": false,
+          "extra_state_attribute_names": [],
+          "device_ieee": "**REDACTED**",
+          "endpoint_id": 1,
+          "available": true,
+          "child_device_id": null,
+          "group_id": null,
+          "installed_version": "0x00000e0b",
+          "in_progress": false,
+          "update_percentage": null,
+          "latest_version": null,
+          "release_summary": null,
+          "release_notes": null,
+          "release_url": null,
+          "supported_features": 23
+        }
+      ]
+    },
+    "child_devices": [],
+    "neighbors": [],
+    "routes": []
+  },
+  "issues": []
+}
